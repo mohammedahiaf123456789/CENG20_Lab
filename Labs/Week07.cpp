@@ -9,8 +9,8 @@ using namespace std;
 
 // Q4 and Q6 are prediction questions: their blocks stay switched off
 // until your tables are filled in. Then change false to true.
-const bool SHOW_Q4 = true;
-const bool SHOW_Q6 = true;
+const bool SHOW_Q4 = false;
+const bool SHOW_Q6 = false;
 
 // Q1: prints an array and whether it obeys the max-heap rule
 void w7Check(const vector<int>& a)
@@ -87,28 +87,16 @@ void heapMenu()
 
         switch (choice) {
         case 1:
-            cout << "Number: ";
-            cin >> value;
-            before = heap.swaps();
-            heap.insert(value);
-            cout << value << " inserted, swaps = "
-                << heap.swaps() - before << endl;
+            // TODO Q5: read a number, insert it, print its swaps
             break;
         case 2:
-            if (heap.removeMax(value))
-                cout << "Removed " << value << endl;
-            else
-                cout << "Heap is empty!" << endl;
+            // TODO Q5: removeMax - print the value or "Heap is empty!"
             break;
         case 3:
-            cout << "Array: ";
-            heap.printArray();
-            cout << endl;
-            heap.printTree();
+            // TODO Q5: printArray, new line, printTree
             break;
         case 4:
-            heap.clear();
-            cout << "Heap cleared." << endl;
+            // TODO Q5: clear the heap
             break;
         case 0:
             break;
